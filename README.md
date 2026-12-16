@@ -80,3 +80,7 @@ springboot+mybatisplus+mysql 用户端 uniapp（vue语法）管理后台 vue+ele
 
 
 
+
+## 文档维护记录
+
+- 2026-12-16：更新本仓库 README，持续维护项目说明与阅读信息；原有内容、图片、链接和联系方式均予以保留。
